@@ -3,7 +3,7 @@
 if(!l&&window.CLINIC_LANG)l=window.CLINIC_LANG;
 if(!l){var n=(navigator.language||"").slice(0,2).toLowerCase();l={ky:"ky",uz:"uz",en:"en"}[n]||"ru"}
 if(!/^(ru|ky|uz|en)$/.test(l))l="ru";window.LANG=l;document.documentElement.lang=l;
-document.write('<script src="i18n/core.js?v=1796361690"><\/script>'+(l!=="ru"?'<script src="i18n/'+l+'.js?v=1796361690"><\/script>':""))})();</script>
+document.write('<script src="i18n/core.js?v=1796364563"><\/script>'+(l!=="ru"?'<script src="i18n/'+l+'.js?v=1796364563"><\/script>':""))})();</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: sticky header + tab bar (bottom on phones), working area below; schedule is a time grid with one column per doctor */
@@ -952,6 +952,7 @@ label.fl,div.fl{min-width:0;grid-template-columns:minmax(0,1fr)}
 .rep-chart{height:170px}
 .rep-chart .b i{min-height:0}
 .rep-chart{justify-content:flex-start}.rep-chart .b{max-width:56px}
+.rep-chart + .flabels{justify-content:flex-start}.rep-chart + .flabels span{max-width:56px}   /* подписи дней — ровно под своими столбиками */
 .rep-note{font-size:13px;margin:6px 0 0}
 .rep-more{display:flex;gap:4px;align-items:center;justify-content:center;padding:10px;font-size:14px}
 .rtwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:0 -4px}
@@ -1042,8 +1043,8 @@ label.fl,div.fl{min-width:0;grid-template-columns:minmax(0,1fr)}
 </div></header>
 <main id="app"></main>
 
-<script src="demo-data.js?v=1796361690"></script>
-<script src="demo-mock.js?v=1796361690"></script>
+<script src="demo-data.js?v=1796364563"></script>
+<script src="demo-mock.js?v=1796364563"></script>
 <script>
 "use strict";
 // ================= утилиты =================
